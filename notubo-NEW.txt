@@ -3480,3 +3480,18 @@ communitech.ca#@#a[href*="/?aff="]
 ! youtube.com###offer-module
 ! youtube.com##ytd-rich-item-renderer #video-title-link[title*="Mix"][href$="start_radio=1"]:upward(ytd-rich-item-renderer)
 ! facebook.com##[data-ad-rendering-role="profile_name"]:upward([aria-posinset]:has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"]))
+
+! ===== Gói nền tảng lớn (YouTube / Facebook) — cú pháp chung, có trong cả 3 bản =====
+! (Phần scriptlet của YouTube nằm trong AAK-Modern.user.js)
+youtube.com##yt-pdg-comment-chip-renderer
+youtube.com###paid-comment-images.ytd-comment-renderer
+youtube.com#?#ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope:nth-of-type(1)
+youtube.com#?#ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope:nth-of-type(2)
+youtube.com#?#ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope:nth-of-type(3)
+youtube.com#?#ytd-reel-shelf-renderer.ytd-item-section-renderer.style-scope:nth-of-type(1)
+youtube.com#?#ytd-reel-shelf-renderer.ytd-item-section-renderer.style-scope:nth-of-type(2)
+youtube.com###details-container
+youtube.com###foreground-content
+youtube.com###offer-module
+youtube.com#?#ytd-rich-item-renderer:-abp-has(#video-title-link[title*="Mix"][href$="start_radio=1"])
+facebook.com#?#[aria-posinset]:-abp-has([data-ad-rendering-role="profile_name"]):-abp-has([data-ad-rendering-role="story_message"]):-abp-has([data-ad-rendering-role^="cta-"])
