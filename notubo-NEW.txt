@@ -3481,6 +3481,76 @@ communitech.ca#@#a[href*="/?aff="]
 ! youtube.com##ytd-rich-item-renderer #video-title-link[title*="Mix"][href$="start_radio=1"]:upward(ytd-rich-item-renderer)
 ! facebook.com##[data-ad-rendering-role="profile_name"]:upward([aria-posinset]:has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"]))
 
+! ===== Bổ sung từ uBlockOrigin/uAssets (chỉ luật chống-adblock cú pháp chung) — 68 dòng =====
+||icelz.to/tv/global-devtools-blocker.js$script
+||naturalhomes.org/img/adblock.gif
+##.inset-x-0[x-data="adblockBanner()"]
+###steadyAdblockContainer
+igorslab.de##.ilab-adblocker-notice
+ftbucket.info###adblock-banner
+abyssplayer.com##.vjs-adblock-note
+masternodes.pro###adblocker
+investmentnews.com###blocker
+topomap.co.nz###modal-adblocker, .in.fade.modal-backdrop
+carsguide.com.au###adBlockMessage
+motherjones.com##.mj-adblock-widget
+##.adblock-whitelist-messaging__article-wrapper
+##.adblock-whitelist-messaging__wrapper
+randaris.app##.adblock-box
+behance.net##[class*="Search-contentBlocker-"]
+@@||cdnjs.cloudflare.com/ajax/libs/blockadblock/*/blockadblock.min.js$script,domain=starblast.io
+civicx.com##.adblock_detector
+boomlive.in###ad_blocker_detect_dialog
+deezer.com##.abp-banner
+stevensducks.com###sidearm-adblock-modal
+moving2canada.com##.ad-blocker-notice
+betaprofiles.com##.adblock
+ratebeer.com##[class^="AdBlockDetector"]
+jimnong.tistory.com##.adblock-on
+bilibili.com##.adblock-tips
+hendersonville.com##.adblock-detected
+otomobilgunluklerim.com##.adblockalert
+||thresholdforum.s3.us-east-2.amazonaws.com/arn:aws:s3:::thresholdforum/javascript_adblockdetector/$script
+light.gg###ad-blocker-nudge
+duhoctrungquoc.vn###danger_adblock
+actiongame.com,brain-games.co.uk,classicgame.com,games-site.co.uk,hiddenobjectgames.com,mahjong.co.uk,mahjong.com,match3.co.uk,match3games.com,mindgames.com,neongames.co.uk,neongames.com,solitaireonline.com,timemanagementgame.com##.adBlocked,.banner
+peacocktv.com##.playback-ad-blocker-notice
+||cined.com/content/plugins/abss-adblock
+html5.gamedistribution.com###gd__adblocker__overlay
+###kanews-modal-adblock
+baomidou.com##astro-island[opts^="{\"name\":\"CheckAdBlocked\""]
+nintendolife.com##.insert-blocker
+||pokeos.com/pokeos-uploads/ads/adblock/$image
+filecrypt.co#@?#form > .protection.online ul > li:not(.buttons):-abp-has(> div:not(.circle_captcha))
+transfermarkt.*##body > div[id]:has(a[href^="/intern/adblock"])
+||static.tvtropes.org/design/js/google-adblock.js$script
+||adblockenterpriseedition.com^
+whiskypreisvergleich.de,whiskyprices.co.uk,whiskyprijzen.be,whiskyprijzen.nl,whiskyprix.be,whiskyprix.fr##.blocker
+playretrogames.com##.adblock
+efukt.com##.efukt-widget-slider-nice-try-adblockers
+efukt.com##.plugs-nice-try-adblockers
+you-porn.com##[id^="adblock"]
+||cdn.rawgit.com^*/AdblockRampok.js$script
+||onhockey.tv/stopadblock*.jpg$image
+findwords.info##div[itemtype="http://schema.org/WPAdBlock"]
+oemdtc.com##.blocker-notice, .blocker-overlay
+##.blocker-notice
+##.blocker-overlay
+3dzip.org##div[id][itemtype="https://schema.org/WPAdBlock"]
+dutchycorp.*##[class^="bmadblock"]
+link-to.net##.ad-block-1
+@@||cloudflare.com/ajax/libs/*/fuckadblock.js$script,domain=depositfiles.org|dfiles.eu
+##.wgAdBlockMessage
+gpxgenerator.com###adBlockDiv
+coinlyhub.com##[class^="bmadblock"]
+###sidearm-adblock-modal
+||cinemaxxl.de/js/adblock.js$script
+||rawgit.com/fahimraza/FK/master/ad-unblocker.js^$script
+yusepjaelani.blogspot.com###showadblock, .modal-backdrop
+##.mdp-deblocker-wrapper
+arcadepunks.com##[class*="ads"]:not(#jetblocker-detect)
+nysainfo.pl###mdp-deblocker-js-disabled
+
 ! ===== Gói nền tảng lớn (YouTube / Facebook) — cú pháp chung, có trong cả 3 bản =====
 ! (Phần scriptlet của YouTube nằm trong AAK-Modern.user.js)
 youtube.com##yt-pdg-comment-chip-renderer
